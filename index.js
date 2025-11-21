@@ -5,5 +5,8 @@
 // For example, given 1 and 3, return 6. Three 1x1 rectangles, two 1x2 rectangles, and one 1x3 rectangle.
 
 function countRectangles(width, height) {
-  return width;
+  let x = width * height;
+  let y = width * height;
+  let result = x + y;
+  return result;
 }
