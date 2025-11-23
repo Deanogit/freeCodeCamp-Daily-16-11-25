@@ -9,4 +9,15 @@ function countRectangles(width, height) {
   let y = width * height;
   let result = x + y;
   return result;
+  // is it something to do with mod large area?
+  //// take the argument 1 & 3,
+  // find 1x1, 1x1, 1x1,
+  // find 2x1, 2x1,
+  // find 3x1,
+  // total 6,
+  //// take the argument 2 & 3
+  // 1x1, 1x1, 1x1, 1x1, 1x1, 1x1,
+  // 2x1, 2x1, 2x1, 2x1,
+  // 3x1, 3x1,
+  // total 18,
 }
