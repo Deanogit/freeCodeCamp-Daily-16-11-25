@@ -18,6 +18,7 @@ function countRectangles(width, height) {
   //// take the argument 2 & 3
   // 1x1, 1x1, 1x1, 1x1, 1x1, 1x1,
   // 2x1, 2x1, 2x1, 2x1,
-  // 3x1, 3x1,
+  // 3x1, 3x1, 3x1, 3x1,
+  // 3x2, 3x2,
   // total 18,
 }
